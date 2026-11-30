@@ -5,7 +5,7 @@
 ### 1. GitHub Page
 _หน้าโปรไฟล์ของตัวเอง ( Markdown / GitHub Pages )_
 
-ลิงก์ส่งงาน: [My Profile] (https://github.com/guidct17160)
+ลิงก์ส่งงาน: [My Profile](https://github.com/guidct17160)
 
 
 ### 2. Int'l Computer Security Day
