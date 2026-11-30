@@ -8,4 +8,4 @@ _หน้าโปรไฟล์ของตัวเอง ( Markdown / GitHu
 ### 2. Int'l Computer Security Day
 _อธิบายคำนิยามและตัวอย่างการใช้งานของ Keyword ด้านความปลอดภัยที่เลือกจาก CompTIA จำนวน 1 คำ_
 
-ลิงก์ส่งงาน: [Overt Security Testing](https://Dechathon.github.io/overt-security-testing)
+ลิงก์ส่งงาน: [Overt Security Testing](https://guidct17160.github.io/Dechathon.github.io/overt-security-testing)
