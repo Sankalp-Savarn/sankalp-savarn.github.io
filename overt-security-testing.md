@@ -8,10 +8,10 @@ _Overt Security Testing: A security assessment or penetration test performed wit
 Overt Testing: Security testing performed where the system administrators and security personnel are aware that the testing is taking place, allowing the assessors to work closely with the organization's staff to minimize operational disruption and evaluate system configurations thoroughly.National Institute of Standards and Technology (NIST) - CSRC Glossary
 
 ## คำแปลด้วย GenAI (2 เครื่องมือ)
-### - เครื่องมือที่ 1: Gemini (Google)
+### เครื่องมือที่ 1: Gemini (Google)
 Overt Security Testing คือการทดสอบความปลอดภัยหรือการเจาะระบบที่ดำเนินการโดยที่ทีมผู้บริหารและฝ่ายไอทีขององค์กรรับทราบและยินยอมอย่างเต็มที่ ทีมผู้ทดสอบจะทำงานร่วมกับทีมป้องกันภายในองค์กรอย่างเปิดเผย เพื่อค้นหาช่องโหว่ ตรวจสอบประสิทธิภาพของมาตรการควบคุมความปลอดภัย และประเมินความสามารถในการตอบสนองต่อเหตุการณ์ภัยคุกคามแบบเรียลไทม์
 
-### - เครื่องมือที่ 2: ChatGPT (OpenAI)
+### เครื่องมือที่ 2: ChatGPT (OpenAI)
 Overt Security Testing เป็นรูปแบบการทดสอบความมั่นคงปลอดภัยทางไซเบอร์ที่ผู้ดูแลระบบและเจ้าหน้าที่ฝ่ายความปลอดภัยรับรู้ถึงการทดสอบที่กำลังเกิดขึ้น ช่วยให้ทีมผู้ประเมินสามารถทำงานประสานงานอย่างใกล้ชิดกับบุคลากรขององค์กร เพื่อลดความเสี่ยงที่จะเกิดผลกระทบต่อการดำเนินงาน และสามารถตรวจสอบการตั้งค่าระบบได้อย่างละเอียดครบถ้วน
 
 ## ตัวอย่างการนำไปใช้งานในโลกความเป็นจริง
